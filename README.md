@@ -3,9 +3,9 @@
 <img src="docs/banner.svg" alt="Supraharmonics Analyzer - real-time grid emission analysis, 9 to 150 kHz" width="100%">
 
 ![FPGA](https://img.shields.io/badge/Xilinx_Zynq--7000-ff9f1c?style=for-the-badge)
-![Board](https://img.shields.io/badge/Digilent_Eclypse_Z7-0A66C2?style=for-the-badge)
-![C](https://img.shields.io/badge/C_+_NEON-555555?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Board](https://img.shields.io/badge/Digilent_Eclypse_Z7-b45309?style=for-the-badge)
+![C](https://img.shields.io/badge/C_+_NEON-78350f?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-92400e?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
