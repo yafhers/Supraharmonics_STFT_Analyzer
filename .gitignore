@@ -1,2 +1,25 @@
+# Vivado: archivos generados (se recrean desde hdl/)
+**/*.runs/
+**/*.ip_user_files/
+**/*.cache/
+**/*.gen/
+**/*.hw/
+**/*.sim/
+**/.Xil/
+*.jou
+*.log
+*.backup.*
 vivado/vivado/
+
+# Capturas y datos generados al medir
+captures/
+*.bin
+
+# Herramientas y editores
+.claude/
 *.asv
+*.lnk
+Thumbs.db
+
+# Proyecto Vivado generado de la primera version (se conserva solo en tu disco)
+legacy/vivado/vivado/
