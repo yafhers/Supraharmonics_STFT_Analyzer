@@ -31,6 +31,15 @@ The FPGA acquires and transforms the signal at 100 MHz and writes frames to DDR 
 
 Figures come from the Vivado implementation report of 31 May 2026.
 
+<img src="docs/assets/h-gallery.svg?v=1" alt="Hardware" width="100%">
+
+<p align="center">
+  <img src="docs/photos/board-top.jpg" alt="Eclypse Z7 with Zmod Scope and Zmod AWG, top view" width="49%">
+  <img src="docs/photos/board-angle.jpg" alt="Eclypse Z7 with Zmod Scope and Zmod AWG, angled view" width="49%">
+</p>
+
+Digilent Eclypse Z7 with the Zmod Scope (ADC, 2 channels) and a Zmod AWG used as a signal source.
+
 <img src="docs/assets/h-structure.svg?v=2" alt="Repository structure" width="100%">
 
 ```
